@@ -9,11 +9,11 @@
 
 ## Before/after và ca khó
 
-Chờ E gửi `reports/before`, `reports/after`, `qc/qc_form.csv`, `qc/review_log.csv` và kết quả phân xử bản R2 để điền.
+Chờ E chạy `normalize/check` trên `exports/before` và `exports/after`, gửi `reports/before`, `reports/after`, `qc/qc_form.csv`, `qc/review_log.csv` cùng kết quả phân xử bản R2; sau đó D tổng hợp ca khó và bất đồng vào mục này.
 
 ## QC và quyết định bàn giao
 
-Chờ E chốt `qc/qc_form.csv` (8 câu), `qc/review_log.csv` và quyết định Release/Hold/Rework.
+Chờ E chốt `qc/qc_form.csv` (8 câu), `qc/review_log.csv` và quyết định Release/Hold/Rework; D sẽ liên kết bằng chứng vào đây.
 
 ## Phân công và lệnh chạy lại
 
