@@ -55,7 +55,7 @@
 
 ## QC và quyết định bàn giao
 
-- **Bằng chứng QC:** Đã hoàn thiện đầy đủ 8/8 mục trong [qc/qc_form.csv](../../qc/qc_form.csv) và 19 dòng vết kiểm toán (lỗi `before`, xác nhận 8 `R_PENDING` trẻ em, sửa seat Pose và phân xử R1–R2) trong [qc/review_log.csv](../../qc/review_log.csv).
+- **Bằng chứng QC:** Đã hoàn thiện đầy đủ 8/8 mục trong [qc/qc_form.csv](../../qc/qc_form.csv) và 20 dòng vết kiểm toán (lỗi `before`, xác nhận 8 `R_PENDING` trẻ em, sửa seat Pose, phân xử R1–R2 và review chéo C→A trên `d22_wa05.jpg`) trong [qc/review_log.csv](../../qc/review_log.csv).
 - **Quyết định đề xuất:** **`Release`** *(có kèm ghi chú minh bạch về giới hạn dữ liệu và 1 ca lệch vị trí gối J14/J15 ở `d22_wa08.jpg` S5)*:
   - **Căn cứ định lượng:** Bản cuối đạt **`0 ERROR`** schema/layout/bbox/pose (`oms_lab check --fail-on-confirmed-errors` exit `0`), **`0 R_CHILD_REVIEW_FLAG`**, 8/8 box trẻ đều có `can_review=true` kèm bằng chứng ảnh; đối chiếu độc lập R1 vs R2 đạt `Box F1 = 1.0000`, `Mean IoU = 0.9650`, `label/seat/age` đạt **`100%`** (vượt ngưỡng `≥ 98%`, tỷ lệ lỗi ước lượng `≤ 5%`), `0` bỏ sót trẻ, `Pose Mean OKS = 0.9710`, và đủ 8/8 mục bằng chứng Phiếu QC 4.
   - **Giới hạn & lưu ý trung thực:** (1) Dữ liệu là ảnh render tổng hợp SVIRO (`real_child_support = 0`), chưa thay thế cho kiểm định hành khách thật trong cabin thực tế; (2) Gold của lớp chưa có nhãn `belt` đã duyệt (`belt_adjudicated = false`), nên độ tin cậy `belt` dựa trên kiểm mắt của nhóm trong `qc/qc_form.csv` câu 5; (3) Đồng thuận R1–R2 đo tính nhất quán giữa 2 người gán, không thay thế bước đối chiếu gold riêng của Coach.
@@ -71,7 +71,7 @@
   - [2A202603148_DoPhuongManh.md](2A202603148_DoPhuongManh.md) *(Vai C — Sửa prelabel OMS `wa11–wa20`)*
   - [2A202603107_NguyenThiMinhTrang.md](2A202603107_NguyenThiMinhTrang.md) *(Vai D — Gán độc lập R2 + Report Lead)*
 - **Công cụ Bonus:** Xem hướng dẫn, cơ sở thuật toán và phân tích giới hạn tại [src/README.md](../../src/README.md).
-- **Môi trường kiểm chứng:** Python `3.14.7`, `oms_lab 1.0.0`, `pytest 9.2.0` (`33/33` starter tests + `7/7` bonus tests PASS).
+- **Môi trường kiểm chứng:** Python `3.14.7`, `oms_lab 1.0.0`, `pytest 9.2.0` (chạy sạch toàn bộ `tests/` + `src/tests/`).
 
 ### Lệnh tái lập toàn bộ kết quả (chạy từ gốc fork, đã kích hoạt `.venv`)
 ```bash
