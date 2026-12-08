@@ -17,4 +17,16 @@ Chờ E chốt `qc/qc_form.csv` (8 câu), `qc/review_log.csv` và quyết địn
 
 ## Phân công và lệnh chạy lại
 
-Ghi liên kết TEAM.md. Ghi lệnh dùng để chuẩn hóa, chạy checker và kiểm bài nộp.
+Phân công chi tiết và vai trò từng người: [TEAM.md](../../TEAM.md) (E cập nhật đủ 5 thành viên). Phần D phụ trách gán độc lập R2 (OMS `w08,w11,w13,w15,w17`; Pose `w08,w13,w20`), đối chiếu bất đồng và chủ trì báo cáo nhóm.
+
+Lệnh chuẩn hóa/kiểm tra từ gốc fork (đã kích hoạt `.venv`):
+
+```bash
+python -m oms_lab normalize --input exports/before --manifest work/images.jsonl --out work/before
+python -m oms_lab check --input work/before --out reports/before --config config/lab.yaml
+python -m oms_lab normalize --input exports/after --manifest work/images.jsonl --out work/after
+python -m oms_lab check --input work/after --out reports/after --config config/lab.yaml --fail-on-confirmed-errors
+python -m oms_lab compare --before reports/before --after reports/after --out reports/compare
+python -m oms_lab strip-metadata
+python -m oms_lab verify-submission
+```
