@@ -70,8 +70,8 @@
   - [2A202603038_NguyenThanhTai.md](2A202603038_NguyenThanhTai.md) *(Vai B — OMS `wa06–wa10` + Pose Job 2)*
   - [2A202603148_DoPhuongManh.md](2A202603148_DoPhuongManh.md) *(Vai C — Sửa prelabel OMS `wa11–wa20`)*
   - [2A202603107_NguyenThiMinhTrang.md](2A202603107_NguyenThiMinhTrang.md) *(Vai D — Gán độc lập R2 + Report Lead)*
-- **Công cụ Bonus:** Xem hướng dẫn, cơ sở thuật toán và phân tích giới hạn tại [src/README.md](../../src/README.md).
-- **Môi trường kiểm chứng:** Python `3.14.7`, `oms_lab 1.0.0`, `pytest 9.2.0` (chạy sạch toàn bộ `tests/` + `src/tests/`).
+- **Công cụ Bonus của nhóm (`src/`):** Bộ công cụ chỉ đọc tổng hợp gồm `src/oms_qc_suite/` (Vai E — Hungarian IAA, Cohen's κ, Krippendorff's α, COCO OKS, Dashboard HTML/SVG 0 byte ảnh nhúng, 6 luật `X_*`, `merge-xml`) và `src/iaa_oms_pose.py` + `src/extra_qc.py` (Vai A — IAA greedy, `X_POSE_NO_PERSON_BOX`, `X_CLIPPED_NOT_OCCLUDED`, `X_DARK_IMAGE_HINT`). Thực nghiệm trên 20 ảnh `class-a` giúp bắt sớm 3 lỗi `X_POSE_NO_PERSON_BOX` (`wa08`/`wa09`), lỗi đảo trái/phải `wa05`, độ lệch gối `77.5–84.6 px` ở `wa08 S5` và ghi nhận 1 False Positive phối cảnh (`wa04` `X_POSE_BONE_OUTLIER`). Chi tiết xem [src/README.md](../../src/README.md).
+- **Môi trường kiểm chứng:** Python `3.14.7`, `oms_lab 1.0.0`, `pytest 9.2.0` (**47/47 tests PASS**: 33 test starter + 14 test Bonus trong `src/tests/`).
 
 ### Lệnh tái lập toàn bộ kết quả (chạy từ gốc fork, đã kích hoạt `.venv`)
 ```bash
