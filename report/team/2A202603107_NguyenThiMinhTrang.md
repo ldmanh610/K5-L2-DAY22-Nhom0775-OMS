@@ -11,7 +11,7 @@ Phụ trách chủ trì hoàn thiện `report/team/group_report.md` và rà soá
 
 ## Đóng góp và kiểm chéo
 
-- Gán 8 lượt annotation trên 6 ảnh unique; export `work_r2/oms_r2.xml` (5 ảnh) và `work_r2/pose_r2.xml` (3 ảnh), gửi E, không commit `work_r2/`.
+- Gán 8 lượt annotation trên 6 ảnh unique; export `work_r2/oms_r2.xml` (5 ảnh) và `work_r2/pose_r2.xml` (3 ảnh), gửi E qua file local/`trang_r2_xmls.zip`, không commit `work_r2/`.
 - Tự soát trước export bằng CVAT API: OMS 14 shapes (person 8, child_seat 5, item 1); Pose 4 skeleton đủ 17 ID `1..17`, đạt scope; đã sửa `d22_wa15.jpg` `can_review=true` cho trẻ, `d22_wa08.jpg` skeleton phải `seat=S5`, `d22_wa20.jpg` `seat=S5`.
 - Sẽ bổ sung kết quả phân xử bất đồng và phần kiểm chéo sau khi E gửi `reports/`, `qc_form.csv`, `review_log.csv`.
 
