@@ -19,6 +19,7 @@ Rà và sửa box OMS trên 10 ảnh `d22_wa11.jpg`–`d22_wa20.jpg`. Đã lưu 
 
 ## Bằng chứng
 
+- Kiểm chứng bàn giao trên commit nộp bài `1c68572`. So sánh XML xuất từ hai job của C với lát cắt `d22_wa11.jpg`–`d22_wa20.jpg` trong `exports/after/oms.xml`. Cả 10 ảnh khớp theo tên lớp, tọa độ, cờ `occluded` và các thuộc tính của từng box. Tổng cộng 24 box gồm 11 `person`, 9 `child_seat` và 4 `item`.
 - Bản export riêng dùng CVAT for images 1.1 (`work/slices/C_manhdo/after_oms.xml` → gộp vào `exports/after/oms.xml`). Checker Day 22 xác nhận 10 ảnh, 24 box, 0 ERROR và 5 REVIEW `R_PENDING` từ cờ `can_review` trên box trẻ.
 - Bằng chứng đối chiếu chung của nhóm tại `qc/review_log.csv`, `qc/qc_form.csv` và `report/team/group_report.md`.
 
